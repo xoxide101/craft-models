@@ -1,0 +1,10 @@
+{
+ "name": "Craft models",
+ "icon": "📦",
+ "about": "AI model copies the apps load (data, no page)",
+ "group": "Data, AI and building",
+ "order": 90,
+ "entry": "",
+ "status": "lab",
+ "hidden": true
+}
